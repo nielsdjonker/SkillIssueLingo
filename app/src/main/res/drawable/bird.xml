@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Full-bleed skeleton bird for in-app use (header / hero), 120x120 viewport -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- skull -->
+    <path android:fillColor="#E9E2D0"
+        android:pathData="M60,8 C76,8 90,20 90,36 C90,52 76,64 60,64 C44,64 30,52 30,36 C30,20 44,8 60,8 Z" />
+    <!-- eye sockets -->
+    <path android:fillColor="#11151C"
+        android:pathData="M48,32 m-8,0 a8,8 0,1 1,16 0 a8,8 0,1 1,-16 0" />
+    <path android:fillColor="#11151C"
+        android:pathData="M72,32 m-8,0 a8,8 0,1 1,16 0 a8,8 0,1 1,-16 0" />
+    <!-- beak -->
+    <path android:fillColor="#F2A33C"
+        android:pathData="M50,48 L60,66 L70,48 Z" />
+    <!-- ribs -->
+    <path android:strokeColor="#E9E2D0" android:strokeWidth="5" android:fillColor="#00000000"
+        android:pathData="M36,82 C48,74 72,74 84,82" />
+    <path android:strokeColor="#E9E2D0" android:strokeWidth="5" android:fillColor="#00000000"
+        android:pathData="M38,96 C49,88 71,88 82,96" />
+    <!-- wing bones -->
+    <path android:strokeColor="#E9E2D0" android:strokeWidth="5" android:fillColor="#00000000"
+        android:pathData="M34,80 C24,86 18,94 21,104" />
+    <path android:strokeColor="#E9E2D0" android:strokeWidth="5" android:fillColor="#00000000"
+        android:pathData="M86,80 C96,86 102,94 99,104" />
+    <!-- legs / feet -->
+    <path android:strokeColor="#E9E2D0" android:strokeWidth="5" android:fillColor="#00000000"
+        android:pathData="M52,104 L52,112 M68,104 L68,112 M44,114 L58,114 M62,114 L76,114" />
+</vector>

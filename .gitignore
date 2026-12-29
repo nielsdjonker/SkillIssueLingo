@@ -1,0 +1,12 @@
+# Build outputs
+build/
+app/build/
+.gradle/
+
+# Machine-local config (contains the local SDK path)
+local.properties
+
+# IDE / OS
+.idea/
+*.iml
+.DS_Store
